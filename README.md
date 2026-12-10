@@ -8,21 +8,6 @@ Open `index.html` in a browser, or serve the folder:
 npx serve .
 ```
 
-## Put it on GitHub
-```
-git init
-git add .
-git commit -m "Portfolio"
-git branch -M main
-git remote add origin https://github.com/jeba57/<your-repo>.git
-git push -u origin main
-```
-
-## Deploy on Vercel
-1. Go to vercel.com, choose **Add New → Project**, and import the GitHub repository.
-2. Framework preset: **Other**. Leave build command and output directory empty.
-3. Deploy. Every `git push` redeploys automatically.
-
 ## What to edit
 | What | Where |
 | --- | --- |
